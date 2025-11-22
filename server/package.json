@@ -1,0 +1,15 @@
+{
+  "name": "jit-infrastructure-signaling-server",
+  "version": "1.0.0",
+  "description": "Minimal signaling server for JIT Infrastructure demo",
+  "main": "signaling-server.js",
+  "scripts": {
+    "start": "node signaling-server.js"
+  },
+  "keywords": ["webrtc", "signaling", "p2p"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.0"
+  }
+}

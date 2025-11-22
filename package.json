@@ -1,0 +1,25 @@
+{
+  "name": "jit-infrastructure-demo",
+  "version": "1.0.0",
+  "description": "Just-In-Time Digital Infrastructure - Proof of Concept",
+  "main": "server/signaling-server.js",
+  "scripts": {
+    "start": "cd server && npm install && node signaling-server.js",
+    "install-deps": "cd server && npm install"
+  },
+  "keywords": [
+    "jit",
+    "infrastructure",
+    "webrtc",
+    "p2p",
+    "llm",
+    "ephemeral",
+    "collaboration"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matthewfarr/Aslan"
+  }
+}
